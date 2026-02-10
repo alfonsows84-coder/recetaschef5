@@ -1,0 +1,17 @@
+
+{
+  "name": "Receta IA - Chef Inteligente",
+  "short_name": "Receta IA",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f8f7f5",
+  "theme_color": "#13ec6d",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3565/3565418.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
